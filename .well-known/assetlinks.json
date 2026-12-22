@@ -1,0 +1,1 @@
+[{"relation":["delegate_permission/common.get_login_creds"],"target":{"namespace":"android_app","package_name":"de.merbitz.flames.passkey","sha256_cert_fingerprints":["C9:68:D8:7A:CC:31:B8:0D:87:23:35:9F:4E:FA:03:A8:E1:F4:CA:B7:77:A9:20:73:73:53:45:18:93:23:D0:56"]}}]
